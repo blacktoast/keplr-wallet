@@ -18,6 +18,7 @@ export function validateIsUsdnFromNoble(
   currency: AppCurrency,
   chainId: string
 ) {
+  console.log("test");
   return (
     (currency.coinMinimalDenom === "uusdn" && chainId === NOBLE_CHAIN_ID) ||
     ("originChainId" in currency &&
